@@ -106,6 +106,44 @@ Immediate action is required because the hiring process is blocked or a signific
 | Candidate A | [Name] | [Date] | [Date] | [Number] |
 |  |  |  |  |  |
 
+## Workflow Exceptions
+
+Candidate stage counts show pipeline volume. Workflow exceptions show where action is required.
+
+| Candidate | Role | Stage | Outstanding Action | Owner | Due | Days Overdue | Candidate Update Status |
+| --- | --- | --- | --- | --- | --- | ---: | --- |
+| Candidate A | [Role] | Interview Complete | Interviewer Feedback | [Owner] | [Date] | 2 | Update Due |
+| Candidate B | [Role] | Interview Complete | Hiring Decision | [Owner] | [Date] | 1 | Updated |
+| Candidate C | [Role] | Final Review | Candidate Communication | Recruiting | [Date] | 1 | Overdue |
+
+### Exception Flags
+
+The dashboard should identify candidates when:
+
+* Interview completed but required feedback is missing
+* Feedback completed but hiring decision is overdue
+* Decision recorded but candidate communication is overdue
+* Candidate remains in a stage beyond its target timeframe
+* Next action has no assigned owner
+* Next action has no due date
+
+### Operational Reporting
+
+Instead of reporting only:
+
+**7 candidates are in Interview Complete**
+
+A more actionable report would show:
+
+**7 candidates completed interviews**
+
+* 3 progressing normally
+* 2 waiting on interviewer feedback
+* 1 waiting on hiring manager decision
+* 1 candidate update overdue
+
+This allows Recruiting Operations to focus follow-up on the specific point of failure rather than simply reporting pipeline volume.
+
 ## Offer Pipeline
 
 | Candidate | Role | Status | Next Action | Owner |
