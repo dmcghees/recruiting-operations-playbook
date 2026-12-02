@@ -42,6 +42,76 @@ Example:
 | Hired | Candidate accepted |
 | Closed | Candidate no longer active |
 
+## Actionable Stage Definitions
+
+A recruiting stage should describe more than where a candidate is in the process.
+
+Each stage should also make clear:
+
+* What event moves the candidate into the stage
+* What action must happen next
+* Who owns that action
+* When the action is due
+* What moves the candidate out of the stage
+* When the candidate should receive an update
+* What happens if the process becomes overdue
+
+### Example: Interview Complete
+
+**Entry Trigger:**  
+The candidate has completed all interviews required for the current stage.
+
+**Feedback Owner:**  
+Each assigned interviewer submits feedback through the approved recruiting system or scorecard.
+
+**Feedback Deadline:**  
+Feedback should be submitted within the organization's established timeframe, such as one business day after the interview.
+
+**Decision Owner:**  
+The hiring manager or designated decision maker reviews completed feedback and determines the candidate's next step.
+
+**Decision Deadline:**  
+A decision should be made within the established service expectation after all required feedback is available.
+
+**Candidate Communication Owner:**  
+Recruiting or the assigned recruiting coordinator communicates the approved next step to the candidate.
+
+**Candidate Update Expectation:**  
+The candidate should receive an update within the established communication timeframe, even when a final decision is still pending.
+
+**Exit Conditions:**
+
+The candidate moves to:
+
+* Next Interview Stage
+* Final Review
+* Offer Process
+* Rejected
+* Withdrawn
+
+**Escalation Trigger:**  
+The stage should be flagged when:
+
+* Required feedback is overdue
+* Feedback is complete but no decision has been recorded
+* A decision has been recorded but the candidate has not been updated
+* The candidate has remained in the stage beyond the defined target
+
+## Why This Matters
+
+A candidate count alone shows volume.
+
+A stage definition with ownership and deadlines shows whether the recruiting process is actually moving.
+
+For example, reporting that five candidates are in "Interview Complete" is less actionable than reporting:
+
+* 2 awaiting interviewer feedback
+* 1 awaiting hiring manager decision
+* 1 decision complete but candidate update overdue
+* 1 progressing normally
+
+This allows Recruiting Operations to identify the specific action preventing each candidate from moving forward.
+
 ## 2. Assign Ownership
 
 Every active candidate should have a next action and an owner.
