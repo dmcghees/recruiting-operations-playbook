@@ -8,12 +8,8 @@ The goal is to make candidate status, next actions, ownership, deadlines, and de
 
 ## Candidate Pipeline
 
-| Candidate | Role | Current Stage | Last Activity | Days in Stage | Next Action | Owner | Due Date | Status |
-| --- | --- | --- | --- | ---: | --- | --- | --- | --- |
-| Candidate A | Operations Coordinator | Recruiter Screen | [Date] | 1 | Schedule Hiring Manager | Recruiting | [Date] | On Track |
-| Candidate B | Operations Coordinator | Hiring Manager Review | [Date] | 4 | Manager Review | Hiring Manager | [Date] | Follow Up |
-| Candidate C | Operations Coordinator | Final Interview | [Date] | 2 | Collect Feedback | Recruiting | [Date] | On Track |
-|  |  |  |  |  |  |  |  |  |
+| Candidate | Role | Current Stage | Stage Entered | Next Action | Action Owner | Action Due | Decision Status | Candidate Update Due | Communication Status | Risk |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 ## Pipeline Stages
 
